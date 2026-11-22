@@ -6,26 +6,26 @@ cask "agentman-cli" do
     end
   end
 
-  version "0.49.0"
+  version "0.49.1"
 
   on_macos do
     on_intel do
-      sha256 "6a5e67844b90ca77cf5ea130c1d107e0ac1483965b52fdf994e4551ad0ef8836"
+      sha256 "54327a182f1673ae79928d6b9f5d1a41d4aee45d77a844144f70156a330970a6"
       url "https://github.com/lenajeremy/agentman/releases/download/v#{version}/agentman_v#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "ee55f8956769875bd2e10084f910fd53910aa29b872b62c4d6c89312626b9321"
+      sha256 "2d01e24bc8fc6dfe3e179ccad7b9f7e5150f05782a521b19b89e2a0373ef6a9f"
       url "https://github.com/lenajeremy/agentman/releases/download/v#{version}/agentman_v#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "0dc3b840cc41f5d3a2295dc57569d7458c37d2c0e3faab5557f9a6acb0aae046"
+      sha256 "e4c990bd850637c7bb8f019b145b2ab8ec044eff7321b65cad7edba9a5781207"
       url "https://github.com/lenajeremy/agentman/releases/download/v#{version}/agentman_v#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "d2ade90c08758cc8bda7223c842bd73f597dfe4e661c50c0142ae5323d1e6916"
+      sha256 "72a3b14f7c788947040d9bbd5719ad500be2385bcded166d0c1635ab77d40350"
       url "https://github.com/lenajeremy/agentman/releases/download/v#{version}/agentman_v#{version}_linux_arm64.tar.gz"
     end
   end
